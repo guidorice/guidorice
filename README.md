@@ -10,6 +10,6 @@ https://ricegeo.dev
 
 ### :wave: Email
 
-* Emails: [alex@ricegeo.dev](mailto:alex@ricegeo.dev), [alex.guido.rice@gmail.com](mailto:alex.guido.rice@gmail.com), [alex@aerialplot.com](mailto:alex@aerialplot.com)
+* Emails: [alex.guido.rice@gmail.com](mailto:alex.guido.rice@gmail.com)
 
-update: 2026-10-03
+update: 2026-12-11
