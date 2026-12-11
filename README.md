@@ -6,6 +6,6 @@ Software developer with 25+ years of experience, now focused on earth observatio
 
 ### :wave: Email
 
-* Emails: [alex.guido.rice@gmail.com](mailto:alex.guido.rice@gmail.com)
+[alex.guido.rice@gmail.com](mailto:alex.guido.rice@gmail.com)
 
 update: 2026-12-11
